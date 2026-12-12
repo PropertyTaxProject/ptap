@@ -8,7 +8,7 @@ from typing import Mapping, Optional
 import requests
 import sentry_sdk
 from docx.shared import Inches
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from flask import render_template
 from flask_mail import Mail, Message
 from PIL import Image
